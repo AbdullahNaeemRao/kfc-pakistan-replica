@@ -89,11 +89,13 @@ a,
   color: black;
 }
 
-/* FIXED BUCKET BUTTON: CSS for the SVG */
+/* BUCKET BUTTON: SVG CSS */
 .bucket-btn {
   background: none;
   border: none;
   padding: 0;
+  width: 50px;
+  height: 50px;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -316,7 +318,6 @@ a,
   transform: scale(1.1);
 }
 
-/* Hover Effect */
 .category-item:hover .teardrop-wrapper {
   transform: translateY(-5px);
 }
@@ -458,7 +459,7 @@ a,
   overflow: hidden;
 }
 
-/* HOVER EFFECT: Turns White with Red Text */
+/* HOVER EFFECT: White button with Red Text */
 .add-bucket-btn {
   background-color: #E4002B;
   color: white;
@@ -606,8 +607,86 @@ a,
   font-weight: bold;
 }
 
+/* =========================================
+   MOBILE RESPONSIVENESS (The Safety Wrapper)
+   ========================================= */
 @media (max-width: 1100px) {
+
+  /* Tablet: 2 columns */
   .deals-grid {
     grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+
+  /* --- NAVBAR Mobile Fix --- */
+  .navbar {
+    padding: 10px 20px;
+    flex-direction: column;
+    align-items: flex-start;
+    position: relative;
+  }
+
+  .nav-left {
+    width: 100%;
+    flex-wrap: wrap;
+  }
+
+  .nav-right {
+    position: absolute;
+    top: 10px;
+    right: 20px;
+  }
+
+  .nav-buttons-container {
+    width: 100%;
+    margin-top: 15px;
+    justify-content: space-between;
+  }
+
+  .nav-btn {
+    padding: 5px 10px;
+    font-size: 11px;
+    flex: 1;
+    /* Stretch buttons to fill width */
+    justify-content: center;
+  }
+
+  /* --- SLIDER Fix --- */
+  .hero-section {
+    height: 250px;
+  }
+
+  /* Half height for phone */
+
+  /* --- REORDER BTN Fix --- */
+  .reorder-bar-btn {
+    width: 90%;
+    font-size: 16px;
+  }
+
+  /* --- GRIDS Fix (Stack 1 by 1) --- */
+  .deals-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .promo-grid {
+    grid-template-columns: 1fr;
+  }
+
+  /* --- FOOTER Fix --- */
+  .footer {
+    padding: 30px 5%;
+  }
+
+  .footer-links-grid {
+    flex-direction: column;
+    gap: 30px;
+    text-align: center;
+  }
+
+  .footer-top {
+    flex-direction: column;
   }
 }
